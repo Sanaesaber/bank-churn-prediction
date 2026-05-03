@@ -1,4 +1,4 @@
-# Bank Customer Churn Prediction
+Bank Customer Churn Prediction
 
 Predicting customer churn using XGBoost with 94.2% accuracy and SHAP explainability.
 
